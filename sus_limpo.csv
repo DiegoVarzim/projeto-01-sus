@@ -1,0 +1,76 @@
+﻿Causa,RO,AC,AM,RR,PA,AP,TO,MA,PI,CE,RN,PB,PE,AL,SE,BA,MG,ES,RJ,SP,PR,SC,RS,MS,MT,GO,DF,Total
+Tuberculose do sistema nervoso,0,0,4,1,3,0,0,0,0,0,0,0,0,0,1,0,0,0,1,2,0,0,0,0,0,0,0,12
+Tuberculose miliar,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,2
+Difteria,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+Coqueluche,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,3,0,4,3,5,3,1,0,0,0,1,22
+Caxumba,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1
+Meningite por Haemophilus,0,0,1,0,0,0,0,0,0,0,0,0,2,0,0,0,1,0,0,1,0,2,1,1,0,0,0,9
+Hepatite viral congênita,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,2
+Sífilis congênita,0,1,2,4,18,2,2,11,10,0,0,3,13,6,2,6,13,3,26,28,2,5,8,4,6,7,5,187
+Doenças pelo vírus da imunodeficiência humana,0,0,0,1,1,0,0,0,0,1,1,0,3,0,0,2,1,0,2,3,0,0,0,1,0,0,0,16
+Feto e recém-nascido afetados por complicações da placenta e das membranas,5,5,5,3,20,7,4,21,14,21,18,8,31,9,8,35,54,12,54,119,73,37,44,6,12,32,55,712
+Feto e recém-nascido afetados por afecções maternas,32,18,74,7,66,30,32,51,65,49,36,37,126,16,31,84,149,50,181,351,216,82,87,20,61,80,73,2104
+Feto e recém-nascido afetados por complicações maternas da gravidez,12,9,60,4,43,10,25,45,48,45,38,30,86,14,33,76,125,31,109,348,136,54,66,16,33,62,42,1600
+Crescimento fetal retardado e desnutrição fetal,1,5,0,1,5,1,3,4,2,7,0,2,6,2,0,24,18,2,10,40,12,3,5,2,1,0,2,158
+Transtorno gestacional de curta duração e baixo peso ao nascer,5,6,0,2,119,10,1,83,29,97,17,13,72,21,22,142,94,15,49,175,17,2,33,22,29,10,13,1098
+Síndrome da angústia respiratória do recém-nascido,4,5,46,13,78,2,8,63,15,39,26,28,37,44,6,86,143,19,93,172,17,34,37,8,28,26,9,1086
+Hemorragia intracraniana não traumática do feto e do recém-nascido,1,0,3,0,1,0,0,0,1,0,0,3,1,2,1,7,6,2,4,13,4,7,7,0,3,3,0,69
+Isoimunização Rh ou ABO do feto e recém-nascido,0,1,1,0,0,0,0,0,0,0,2,0,5,0,0,2,0,1,0,3,0,2,0,0,3,0,0,20
+Outras doenças hemolíticas do feto recém-nascido devido à isoimunização,0,0,4,3,8,1,0,6,0,3,0,5,0,1,1,4,1,0,2,14,2,3,3,1,3,1,1,67
+Enterocolite necrotizante do feto e do recém-nascido,7,0,8,2,41,1,5,22,8,24,17,10,27,9,17,63,61,22,50,140,17,24,41,16,9,23,9,673
+Feto e recém-nascido afetados por placenta prévia e descolamento prematuro da placenta,5,3,19,2,19,5,11,14,14,14,10,14,29,3,8,27,44,14,30,113,28,26,19,9,3,31,11,525
+Feto e recém-nascido afetados por afecções do cordão umbilical,1,0,4,0,2,0,2,0,2,4,1,0,3,1,2,8,6,3,5,18,7,4,2,0,1,4,1,81
+Feto e recém-nascido afetados por outras complicações do trabalho de parto e do parto,0,10,15,2,16,0,8,7,5,17,5,11,16,2,3,24,34,7,19,94,37,13,8,3,4,16,3,379
+Traumatismo ocorrido durante o parto,0,0,0,0,2,0,1,1,2,2,1,0,3,2,0,1,3,1,1,6,1,3,1,0,2,1,1,35
+Hipóxia intrauterina e asfixia ao nascer,8,9,15,12,81,9,6,52,21,50,15,28,50,37,8,117,84,27,108,203,25,39,41,10,16,13,13,1097
+"Síndrome da aspiração neonatal, exceto leite e alimento regurgitado",7,6,36,2,43,4,3,36,12,12,1,11,30,13,5,52,28,1,41,45,8,10,19,11,12,20,6,474
+Transtornos respiratórios e cardiovascularesulares específicos do período neonatal,14,10,74,9,156,7,10,58,23,55,25,46,80,40,11,126,95,16,66,241,29,43,39,18,37,33,5,1366
+"Infecções específicas do período neonatal, exceto a Síndrome da Rubéola Congênita e a Hepatite viral congênita",34,15,38,14,129,19,28,121,40,117,49,62,119,114,39,199,207,67,167,430,52,67,87,34,68,59,26,2401
+"Hemorragia neonatal, exceto a intracraniana não traumática",1,0,4,0,6,0,1,4,0,4,4,0,5,3,0,11,5,3,5,15,2,5,1,1,3,0,0,83
+Outras icterícias neonatais,1,0,4,0,10,0,2,1,1,0,0,0,0,0,0,0,2,0,3,1,1,1,1,1,1,0,0,30
+Transtornos endócrinos e metabólicos transitórios específicos do feto e do recém-nascido,4,2,7,0,10,2,2,1,2,5,5,0,9,1,0,8,5,0,13,14,11,2,9,4,5,4,2,127
+Outros transtornos hematológicos do feto e do recém-nascido,0,1,1,1,5,0,0,6,0,6,3,1,9,0,1,9,6,0,17,35,3,7,4,1,2,2,0,120
+Transtornos gestacionais de curta duração e baixo peso ao nascer,3,2,8,2,6,0,4,6,4,10,1,9,27,4,1,13,17,3,5,39,3,6,4,6,1,5,1,190
+Afecções que comprometem o tegumento da regulação térmica do feto recém-nascido,0,0,8,1,5,1,2,2,4,4,5,2,12,2,4,3,6,1,6,27,6,4,2,3,2,3,5,120
+Tuberculose respiratória com confirmação bacteriológica e histológica,0,0,2,2,0,0,0,2,0,0,0,0,0,0,1,1,0,0,0,0,1,0,1,0,0,0,0,10
+Tuberculose das vias respiratórias sem confirmação bacteriológica ou histológica,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0,0,0,5
+"Meningite, exceto a causada por Haemophilus influenzae",2,2,0,0,1,0,0,3,1,4,1,0,5,3,0,9,7,5,7,44,13,5,6,1,5,6,0,130
+Infecções agudas das vias aéreas superiores,0,0,2,0,3,2,0,2,0,2,0,1,1,1,1,2,5,1,1,8,4,2,0,1,3,3,2,47
+Pneumonia,14,22,95,25,133,17,17,40,26,50,13,49,61,32,15,76,103,16,114,234,55,27,25,16,41,41,18,1375
+Outras infecções agudas das vias aéreas inferiores,5,21,15,2,12,1,7,16,12,12,5,10,92,9,22,39,58,17,64,106,18,22,24,13,16,23,24,665
+Algumas doenças crônicas das vias aéreas inferiores,3,1,0,0,4,0,0,2,2,1,2,1,4,1,0,3,5,0,4,16,2,2,5,0,1,1,0,60
+Algumas doenças pulmonares devidas a agentes externos,0,1,7,0,11,5,0,5,5,4,4,1,4,0,1,12,13,1,4,22,1,2,5,1,4,9,0,122
+Anemias nutricionais,1,0,1,0,3,0,0,3,0,0,0,0,0,0,1,0,1,0,1,0,0,0,0,0,2,0,0,13
+Outras doenças bacterianas,9,1,16,5,35,12,1,49,5,26,4,18,30,23,7,82,51,0,63,108,19,20,13,7,13,8,4,629
+Hipotireoidismo congênito,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1
+Diabetes mellitus,1,0,0,0,3,0,0,0,1,0,1,0,0,2,0,1,1,0,1,5,1,0,1,0,1,1,1,21
+Fenilcetonúria clássica,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+Depleção de volume,0,0,2,0,3,0,0,4,0,0,0,0,1,0,0,5,1,0,3,5,3,0,0,1,3,1,0,32
+Epilepsia e estado de mal epiléptico,4,2,7,4,5,0,1,5,7,7,1,2,9,4,1,12,17,1,8,27,11,7,7,4,6,5,5,169
+Síndrome de Down,2,0,10,0,4,1,2,4,5,2,0,4,13,2,2,7,11,4,15,41,14,8,15,2,4,7,4,183
+Infecção do trato urinário de localização não especificada,0,0,0,0,0,0,0,3,1,4,3,1,3,4,1,1,8,5,8,16,3,0,1,1,2,2,0,67
+Febre reumática aguda e doença reumática crônica do coração,1,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,5
+Doenças infecciosas intestinais,3,17,50,16,55,4,12,38,15,18,9,7,37,11,3,34,22,15,38,56,17,13,9,14,34,19,1,567
+Algumas doenças bacterianas zoonóticas,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+Febres por arbovírus e febres hemorrágicas virais,0,1,0,0,0,0,0,2,0,0,0,5,1,1,0,6,23,0,7,17,5,4,0,2,3,15,8,100
+Rickettsioses,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,2
+Doenças devidas a protozoários,0,0,4,14,3,0,2,6,1,0,1,0,0,0,0,2,1,0,0,3,0,0,0,1,4,0,0,42
+Helmintíases,0,0,2,1,0,0,0,2,0,1,0,0,1,0,0,2,0,1,1,0,0,0,0,0,1,0,0,12
+"Doenças infecciosas, outras e as não especificadas",0,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,1,0,2,0,0,0,0,0,0,0,0,7
+Desnutrição e outras deficiências nutricionais,0,10,24,8,15,1,1,9,6,7,1,5,11,3,0,9,4,2,5,13,2,3,4,1,12,2,0,158
+Acidentes de transporte,13,5,7,2,17,4,9,25,5,12,3,5,10,5,4,23,34,7,7,31,39,15,11,9,17,16,0,335
+"Envenenamento acidental por exposição a drogas, medicamentos e substâncias biológicas",0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,1,1,5
+Envenenamento acidental por exposição a outras substâncias nocivas,0,0,2,1,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,2,2,1,0,0,0,0,0,10
+Síndrome da morte súbita na infância,0,7,0,3,11,1,1,2,5,2,1,2,0,1,0,6,14,0,2,24,12,7,10,5,2,1,0,119
+Quedas acidentais,0,0,5,1,6,2,1,3,0,2,0,2,4,0,0,7,7,3,7,10,4,1,6,1,2,1,2,77
+"Exposição à fumaça, ao fogo e às chamas",1,0,2,0,1,1,0,3,4,1,1,0,0,0,0,1,1,1,3,7,5,0,2,0,2,0,1,37
+Exposição às forças da natureza,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2,1,0,0,2,0,0,0,0,6
+Afogamento e submersão acidentais,4,9,24,5,46,6,4,30,8,13,6,8,29,3,8,37,37,7,26,59,27,15,22,7,22,30,9,501
+Outros riscos acidentais à respiração,9,4,20,9,45,5,7,29,13,21,7,15,52,15,7,24,40,40,151,183,64,25,58,35,27,29,17,951
+"Exposição à corrente elétrica, à radiação e a temperaturas e pressões extremas",2,1,0,0,2,0,0,4,4,1,3,2,3,7,0,1,0,0,0,2,0,0,1,1,0,3,1,38
+Agressões,1,0,27,18,6,1,1,10,2,2,1,3,9,0,1,10,7,8,11,19,10,10,8,2,2,8,2,179
+Eventos cuja intenção é indeterminada,1,0,11,3,14,2,2,2,0,14,2,2,9,7,0,16,28,4,13,54,8,2,6,5,6,6,3,220
+Exposição a forças mecânicas inanimadas,1,0,3,0,0,0,0,2,0,1,0,0,0,0,1,1,1,0,1,2,0,2,1,1,2,3,0,22
+Reação anormal em paciente ou complicações tardias de procedimentos médicos,1,0,0,0,1,1,0,11,0,0,3,0,2,2,0,3,1,1,2,4,1,0,1,0,0,1,1,36
+"Efeitos adversos de drogas, medicamentos e substâncias biológicas usadas com finalidade terapêutica",0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,1,2,0,0,0,1,0,1,0,7
+"Sintomas, sinais, achados anormais de exames clínicos e laboratoriais não classificados em outra parte",3,12,53,8,102,7,2,45,9,11,4,15,12,11,10,95,88,2,54,153,25,21,29,10,33,24,3,841
